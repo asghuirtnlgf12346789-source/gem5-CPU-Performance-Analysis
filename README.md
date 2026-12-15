@@ -81,3 +81,7 @@ python3 analysis/plot_results_x86.py
 Full simulation requires a separate gem5 installation.
 See the documented compilation and simulation commands.
 
+
+## Technical Report
+
+[View Technical Report (PDF)](docs/Technical_Report.pdf)
