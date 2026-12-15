@@ -1,0 +1,16 @@
+./build/RISCV/gem5.opt -d results_riscv_branchy_o3 configs/deprecated/example/se.py --cpu-type=DerivO3CPU --caches -c benchmarks/riscv/branchy
+./build/RISCV/gem5.opt -d results_riscv_branchy_timing configs/deprecated/example/se.py --cpu-type=TimingSimpleCPU --caches -c benchmarks/riscv/branchy
+./build/RISCV/gem5.opt -d results_riscv_floating_o3 configs/deprecated/example/se.py --cpu-type=DerivO3CPU --caches -c benchmarks/riscv/floating
+./build/RISCV/gem5.opt -d results_riscv_floating_timing configs/deprecated/example/se.py --cpu-type=TimingSimpleCPU --caches -c benchmarks/riscv/floating
+./build/RISCV/gem5.opt -d results_riscv_integer_o3 configs/deprecated/example/se.py --cpu-type=DerivO3CPU --caches -c benchmarks/riscv/integer
+./build/RISCV/gem5.opt -d results_riscv_integer_timing configs/deprecated/example/se.py --cpu-type=TimingSimpleCPU --caches -c benchmarks/riscv/integer
+./build/RISCV/gem5.opt -d results_riscv_memory_o3 configs/deprecated/example/se.py --cpu-type=DerivO3CPU --caches -c benchmarks/riscv/memory
+./build/RISCV/gem5.opt -d results_riscv_memory_timing configs/deprecated/example/se.py --cpu-type=TimingSimpleCPU --caches -c benchmarks/riscv/memory
+./build/X86/gem5.opt -d results_branchy_o3 configs/deprecated/example/se.py --cpu-type=DerivO3CPU --caches -c benchmarks/branchy
+./build/X86/gem5.opt -d results_branchy_timing_cache configs/deprecated/example/se.py --cpu-type=TimingSimpleCPU --caches -c benchmarks/branchy
+./build/X86/gem5.opt -d results_floating_o3 configs/deprecated/example/se.py --cpu-type=DerivO3CPU --caches -c benchmarks/floating
+./build/X86/gem5.opt -d results_floating_timing_cache configs/deprecated/example/se.py --cpu-type=TimingSimpleCPU --caches -c benchmarks/floating
+./build/X86/gem5.opt -d results_integer_o3 configs/deprecated/example/se.py --cpu-type=DerivO3CPU --caches -c benchmarks/integer
+./build/X86/gem5.opt -d results_integer_timing_cache configs/deprecated/example/se.py --cpu-type=TimingSimpleCPU --caches -c benchmarks/integer
+./build/X86/gem5.opt -d results_memory_o3 configs/deprecated/example/se.py --cpu-type=DerivO3CPU --caches -c benchmarks/memory
+./build/X86/gem5.opt -d results_memory_timing_cache configs/deprecated/example/se.py --cpu-type=TimingSimpleCPU --caches -c benchmarks/memory
